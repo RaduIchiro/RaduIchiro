@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Radu Ichiro — Finance and markets, building web tools with React and AI">
+<style>
+.t{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Helvetica,Arial,sans-serif}
+.name{font-size:64px;font-weight:700;fill:#0b1510;letter-spacing:-1.5px}
+.sub{font-size:22px;fill:#5b6660}
+.tag{font-size:14px;font-weight:600;fill:#059669;letter-spacing:3px}
+.line{fill:none;stroke:#059669;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.2s ease-out .4s forwards}
+.area{fill:url(#g);opacity:0;animation:fade 1.2s ease-out 2.6s forwards}
+.dot{fill:#059669;opacity:0;animation:fade .4s ease-out 3.4s forwards,pulse 2s ease-in-out 3.8s infinite}
+.in{opacity:0;animation:fade .8s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes pulse{0%,100%{r:6}50%{r:9}}
+@media (prefers-reduced-motion:reduce){.line{animation:none;stroke-dashoffset:0}.area,.dot,.in{animation:none;opacity:1}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#059669" stop-opacity=".28"/><stop offset="1" stop-color="#059669" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="#f3f5f3"/>
+<g stroke="#dfe6e1" stroke-width="1"><line x1="700" y1="40" x2="700" y2="260"/><line x1="800" y1="40" x2="800" y2="260"/><line x1="900" y1="40" x2="900" y2="260"/><line x1="1000" y1="40" x2="1000" y2="260"/><line x1="1100" y1="40" x2="1100" y2="260"/><line x1="660" y1="80" x2="1160" y2="80"/><line x1="660" y1="140" x2="1160" y2="140"/><line x1="660" y1="200" x2="1160" y2="200"/><line x1="660" y1="260" x2="1160" y2="260"/></g>
+<path class="area" d="M660 220 L720 205 L770 212 L820 180 L870 190 L920 150 L970 162 L1020 120 L1070 128 L1120 92 L1150 80 L1150 260 L660 260 Z"/>
+<path class="line" d="M660 220 L720 205 L770 212 L820 180 L870 190 L920 150 L970 162 L1020 120 L1070 128 L1120 92 L1150 80"/>
+<circle class="dot" cx="1150" cy="80" r="6"/>
+<g class="t">
+<text class="tag in" x="64" y="98" style="animation-delay:.1s">FINANCE · MARKETS · WEB</text>
+<text class="name in" x="62" y="168" style="animation-delay:.3s">Radu Ichiro</text>
+<text class="sub in" x="64" y="212" style="animation-delay:.6s">Business student in Japan · building finance tools</text>
+<text class="sub in" x="64" y="242" style="animation-delay:.8s">with React, TypeScript &amp; AI</text>
+</g>
+</svg>
